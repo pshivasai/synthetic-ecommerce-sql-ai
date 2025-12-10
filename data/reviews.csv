@@ -1,0 +1,51 @@
+review_id,customer_id,product_id,rating,review_date,comment
+1,3,6,5,2024-03-05,Excellent noise cancellation.
+2,7,11,4,2024-03-06,Good sound but a bit heavy.
+3,12,8,5,2024-03-07,Super fast transfers.
+4,1,1,4,2024-03-08,Comfortable for daily use.
+5,18,22,5,2024-03-09,Immersive experience.
+6,5,15,4,2024-03-10,Sturdy bottle, keeps water cold.
+7,10,3,5,2024-03-11,Great color accuracy.
+8,4,7,3,2024-03-12,Decent but low-light is mediocre.
+9,15,18,5,2024-03-13,Love the height presets.
+10,21,25,4,2024-03-14,Solid range and speed.
+11,30,16,4,2024-03-15,Flexible and bright.
+12,9,13,5,2024-03-16,Smooth performance.
+13,2,11,4,2024-03-17,Portable and loud.
+14,6,24,5,2024-03-18,Very bright for its size.
+15,8,11,4,2024-03-19,Good value speaker.
+16,14,28,5,2024-03-20,Clears dust well.
+17,22,3,5,2024-03-21,Sharp display.
+18,11,17,5,2024-03-22,Back pain is gone.
+19,16,20,4,2024-03-23,Clean audio for calls.
+20,19,12,4,2024-03-24,Accurate step counting.
+21,20,11,4,2024-03-25,Clear mids and highs.
+22,23,13,5,2024-03-26,Battery lasts long.
+23,24,25,4,2024-03-27,Setup was easy.
+24,25,23,5,2024-03-28,Great stabilization.
+25,26,38,4,2024-03-29,Responsive controls.
+26,27,16,5,2024-03-30,Great desk lighting.
+27,28,17,5,2024-03-31,Very comfy chair.
+28,29,28,4,2024-04-01,Air feels fresher.
+29,31,2,5,2024-04-02,Keys feel amazing.
+30,32,39,4,2024-04-03,Streams flawlessly.
+31,33,35,4,2024-04-04,Good smart bulbs.
+32,34,22,5,2024-04-05,Next-level gaming.
+33,35,29,4,2024-04-06,Even grind size.
+34,36,30,5,2024-04-07,Barista-level shots.
+35,37,31,4,2024-04-08,Boils fast.
+36,38,37,5,2024-04-09,Great for family.
+37,39,32,5,2024-04-10,Sharp and balanced.
+38,40,24,5,2024-04-11,Perfect movie nights.
+39,13,28,4,2024-04-12,Noticeably less dust.
+40,17,11,4,2024-04-13,Good but bass light.
+41,5,1,4,2024-04-14,Tracks well.
+42,6,10,5,2024-04-15,Charges fast.
+43,7,26,4,2024-04-16,Quiet drive.
+44,8,21,5,2024-04-17,Responsive tablet.
+45,9,34,5,2024-04-18,Cleans thoroughly.
+46,10,14,4,2024-04-19,Comfortable straps.
+47,11,5,5,2024-04-20,Great angle options.
+48,12,9,4,2024-04-21,Protects phone well.
+49,14,6,5,2024-04-22,Top-tier audio.
+50,15,4,4,2024-04-23,Convenient ports.

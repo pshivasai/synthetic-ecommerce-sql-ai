@@ -1,0 +1,41 @@
+product_id,sku,name,category,price,stock_qty
+1,SKU-1001,Wireless Mouse,Electronics,24.99,320
+2,SKU-1002,Mechanical Keyboard,Electronics,79.99,210
+3,SKU-1003,27" 4K Monitor,Electronics,329.00,85
+4,SKU-1004,USB-C Hub,Electronics,34.50,500
+5,SKU-1005,Laptop Stand,Accessories,42.00,260
+6,SKU-1006,Noise Cancelling Headphones,Electronics,189.00,140
+7,SKU-1007,Webcam 1080p,Electronics,59.99,300
+8,SKU-1008,Portable SSD 1TB,Electronics,119.00,180
+9,SKU-1009,Smartphone Case,Accessories,18.99,650
+10,SKU-1010,Wireless Charger,Electronics,27.50,420
+11,SKU-1011,Bluetooth Speaker,Electronics,54.99,240
+12,SKU-1012,Fitness Tracker,Wearables,74.00,190
+13,SKU-1013,Smartwatch,Wearables,229.00,130
+14,SKU-1014,Backpack 25L,Accessories,65.00,210
+15,SKU-1015,Water Bottle 1L,Home,19.50,480
+16,SKU-1016,Desk Lamp,Home,39.99,260
+17,SKU-1017,Ergonomic Chair,Furniture,249.00,70
+18,SKU-1018,Standing Desk,Furniture,489.00,55
+19,SKU-1019,HDMI Cable 6ft,Electronics,9.99,900
+20,SKU-1020,Microphone USB,Electronics,89.00,160
+21,SKU-1021,Graphic Tablet,Electronics,139.00,110
+22,SKU-1022,VR Headset,Electronics,399.00,60
+23,SKU-1023,Action Camera,Electronics,259.00,95
+24,SKU-1024,Portable Projector,Electronics,299.00,75
+25,SKU-1025,Router WiFi 6,Electronics,149.00,130
+26,SKU-1026,External HDD 2TB,Electronics,79.00,200
+27,SKU-1027,LED Strip Lights,Home,24.00,500
+28,SKU-1028,Air Purifier,Home,189.00,90
+29,SKU-1029,Coffee Grinder,Home,72.00,140
+30,SKU-1030,Espresso Machine,Home,349.00,65
+31,SKU-1031,Electric Kettle,Home,39.00,310
+32,SKU-1032,Chef Knife,Home,59.00,220
+33,SKU-1033,Cookware Set 10pc,Home,189.00,80
+34,SKU-1034,Vacuum Robot,Home,329.00,70
+35,SKU-1035,Smart Light Bulb 2pk,Home,29.99,430
+36,SKU-1036,TV 55" 4K,Electronics,649.00,50
+37,SKU-1037,Game Console,Electronics,499.00,55
+38,SKU-1038,Wireless Game Controller,Electronics,64.99,200
+39,SKU-1039,Streaming Stick,Electronics,49.99,260
+40,SKU-1040,Electric Scooter,Outdoors,599.00,35
